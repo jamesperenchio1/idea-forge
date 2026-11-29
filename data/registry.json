@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "description": "Master index of all generated app ideas. Prevents duplicates across runs.",
-  "total_ideas": 190,
+  "total_ideas": 191,
   "ideas": [
     {
       "id": "khone-li-trap-dark-moon-run-don-khon-2026-11-05",
@@ -2941,6 +2941,22 @@
         "Open Exchange Rates",
         "World Bank Indicators API"
       ]
+    },
+    {
+      "id": "peat-canal-weir-board-water-table-keeper-2026-11-29",
+      "title": "PapanPaya — Peat-Canal Weir-Board Rain-Banking Planner, Water-Table Dip Log & Fire-Season Hold Ledger for Smallholder Oil-Palm Growers, North Selangor",
+      "file": "2026-11-29_peat-canal-weir-board-water-table-keeper-ledger.md",
+      "created_at": "2026-11-29T08:10:00+07:00",
+      "industry": "environment_ecology",
+      "sub_industry": "peatland_canal_weir_board_water_table",
+      "geography": "southeast_asia",
+      "concept_hash": "peat-canal-weir-board-rain-banking-and-water-table-dip-ledger+sungai-besar-sekinchan-kuala-selangor-tanjong-karang-north-selangor-malaysia+smallholder-peat-oil-palm-growers-and-canal-committee-keepers",
+      "apis_used": [
+        "Open-Meteo Forecast API",
+        "Open-Meteo Historical Archive API",
+        "World Bank Indicators API",
+        "Open Exchange Rates"
+      ]
     }
   ],
   "concept_hashes_used": [
@@ -3132,7 +3148,8 @@
     "kolae-beach-launch-surf-go-no-go-and-monsoon-haul-up-rota+sai-buri-panare-yaring-pattani-deep-south-thailand+pattani-malay-small-boat-fishermen-and-village-boat-group-heads",
     "summit-rain-cold-lahar-arrival-clock-and-riverbed-crew-headcount-board+besuk-kobokan-candipuro-pronojiwo-semeru-lumajang-east-java-indonesia+penambang-pasir-sand-miner-crews-mandor-heads-and-desa-tangguh-bencana-volunteers",
     "bun-bang-fai-rocket-launch-wind-gust-go-no-go-and-fallout-zone-crowd-line-board+yasothon-phanom-phrai-roi-et-isan-thailand+village-rocket-makers-launch-captains-and-festival-safety-marshals",
-    "agri-spray-drone-dawn-wind-drift-and-border-airspace-precheck-ledger+tri-ton-tinh-bien-thoai-son-an-giang-mekong-delta-vietnam+hired-rice-spray-drone-pilots-and-their-farmer-clients"
+    "agri-spray-drone-dawn-wind-drift-and-border-airspace-precheck-ledger+tri-ton-tinh-bien-thoai-son-an-giang-mekong-delta-vietnam+hired-rice-spray-drone-pilots-and-their-farmer-clients",
+    "peat-canal-weir-board-rain-banking-and-water-table-dip-ledger+sungai-besar-sekinchan-kuala-selangor-tanjong-karang-north-selangor-malaysia+smallholder-peat-oil-palm-growers-and-canal-committee-keepers"
   ],
   "industries_covered": {
     "real_estate_urban": [
@@ -3233,7 +3250,8 @@
       "soil_contamination",
       "coral_reef",
       "noise_pollution",
-      "wildlife_poaching"
+      "wildlife_poaching",
+      "peatland_canal_weir_board_water_table"
     ],
     "transportation_mobility": [
       "elephant_crossing_alerts",
@@ -3324,20 +3342,20 @@
       "expat_relocation"
     ]
   },
-  "last_updated": "2026-11-28T08:05:00+07:00",
+  "last_updated": "2026-11-29T08:10:00+07:00",
   "rotation_state": {
-    "last_industry": "defense_security",
-    "last_sub_industry": "agri_spray_drone_border_airspace_precheck",
-    "last_geography": "southeast_asia",
+    "last_industry": "environment_ecology",
+    "last_sub_industry": "peatland_canal_weir_board_water_table",
+    "last_geography": "malaysia",
     "last_3_industries": [
-      "disaster_emergency",
       "culture_religion",
-      "defense_security"
+      "defense_security",
+      "environment_ecology"
     ],
     "last_3_geographies": [
-      "indonesia",
       "thailand",
-      "southeast_asia"
+      "southeast_asia",
+      "malaysia"
     ]
   }
 }
