@@ -1,8 +1,24 @@
 {
   "version": "1.0",
   "description": "Master index of all generated app ideas. Prevents duplicates across runs.",
-  "total_ideas": 191,
+  "total_ideas": 192,
   "ideas": [
+    {
+      "id": "coconut-palm-sugar-sap-boil-planner-amphawa-2026-11-30",
+      "title": "NamTanMuea — Wet-Day Sap-Boil Decision Sheet & Batch Ledger for Coconut Palm-Sugar Climbers and Wok-Boilers in Amphawa, Samut Songkhram",
+      "file": "2026-11-30_coconut-palm-sugar-sap-boiling-wet-day-batch-planner-amphawa-tappers.md",
+      "created_at": "2026-11-30T08:10:00+07:00",
+      "industry": "food_beverage",
+      "sub_industry": "coconut_palm_sugar_sap_boiling",
+      "geography": "thailand",
+      "concept_hash": "coconut-palm-sugar-wet-day-sap-boil-decision-sheet-and-batch-ledger+amphawa-bang-khonthi-samut-songkhram-thailand+family-coconut-sugar-climbers-and-wok-boilers",
+      "apis_used": [
+        "Open-Meteo Forecast API",
+        "Open-Meteo Archive API",
+        "ExchangeRate-API",
+        "World Bank Open Data"
+      ]
+    },
     {
       "id": "khone-li-trap-dark-moon-run-don-khon-2026-11-05",
       "title": "LiMuet — Dark-Moon Fish-Run & Falling-River Trap-Setting Planner for Li-Trap Fishing Families at Khone Falls, Si Phan Don",
@@ -3149,7 +3165,8 @@
     "summit-rain-cold-lahar-arrival-clock-and-riverbed-crew-headcount-board+besuk-kobokan-candipuro-pronojiwo-semeru-lumajang-east-java-indonesia+penambang-pasir-sand-miner-crews-mandor-heads-and-desa-tangguh-bencana-volunteers",
     "bun-bang-fai-rocket-launch-wind-gust-go-no-go-and-fallout-zone-crowd-line-board+yasothon-phanom-phrai-roi-et-isan-thailand+village-rocket-makers-launch-captains-and-festival-safety-marshals",
     "agri-spray-drone-dawn-wind-drift-and-border-airspace-precheck-ledger+tri-ton-tinh-bien-thoai-son-an-giang-mekong-delta-vietnam+hired-rice-spray-drone-pilots-and-their-farmer-clients",
-    "peat-canal-weir-board-rain-banking-and-water-table-dip-ledger+sungai-besar-sekinchan-kuala-selangor-tanjong-karang-north-selangor-malaysia+smallholder-peat-oil-palm-growers-and-canal-committee-keepers"
+    "peat-canal-weir-board-rain-banking-and-water-table-dip-ledger+sungai-besar-sekinchan-kuala-selangor-tanjong-karang-north-selangor-malaysia+smallholder-peat-oil-palm-growers-and-canal-committee-keepers",
+    "coconut-palm-sugar-wet-day-sap-boil-decision-sheet-and-batch-ledger+amphawa-bang-khonthi-samut-songkhram-thailand+family-coconut-sugar-climbers-and-wok-boilers"
   ],
   "industries_covered": {
     "real_estate_urban": [
@@ -3275,7 +3292,8 @@
       "food_allergen_alerts",
       "street_vendor_maps",
       "hygiene_scores",
-      "local_market_inventory"
+      "local_market_inventory",
+      "coconut_palm_sugar_sap_boiling"
     ],
     "wildlife_biodiversity": [
       "nocturnal_activity",
@@ -3342,20 +3360,20 @@
       "expat_relocation"
     ]
   },
-  "last_updated": "2026-11-29T08:10:00+07:00",
+  "last_updated": "2026-11-30T08:10:00+07:00",
   "rotation_state": {
-    "last_industry": "environment_ecology",
-    "last_sub_industry": "peatland_canal_weir_board_water_table",
-    "last_geography": "malaysia",
+    "last_industry": "food_beverage",
+    "last_sub_industry": "coconut_palm_sugar_sap_boiling",
+    "last_geography": "thailand",
     "last_3_industries": [
-      "culture_religion",
       "defense_security",
-      "environment_ecology"
+      "environment_ecology",
+      "food_beverage"
     ],
     "last_3_geographies": [
-      "thailand",
       "southeast_asia",
-      "malaysia"
+      "malaysia",
+      "thailand"
     ]
   }
 }
