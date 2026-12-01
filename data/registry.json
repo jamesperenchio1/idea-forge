@@ -1,8 +1,24 @@
 {
   "version": "1.0",
   "description": "Master index of all generated app ideas. Prevents duplicates across runs.",
-  "total_ideas": 192,
+  "total_ideas": 193,
   "ideas": [
+    {
+      "id": "cricket-farm-cold-night-egg-tray-planner-khon-kaen-2026-12-01",
+      "title": "JingLeed Night — Cold-Snap Egg-Tray & Heat-Lamp Night Planner for Backyard Cricket Farmers in Khon Kaen's Ban Nong Hoi Cricket Cluster",
+      "file": "2026-12-01_cricket-farm-cold-night-egg-tray-heat-plan-khon-kaen-farmers.md",
+      "created_at": "2026-12-01T08:10:00+07:00",
+      "industry": "agriculture_farming",
+      "sub_industry": "edible_cricket_farming",
+      "geography": "thailand",
+      "concept_hash": "edible-cricket-cold-night-egg-tray-and-heat-lamp-planner+khon-kaen-maha-sarakham-isan-thailand+backyard-concrete-pen-cricket-farm-households",
+      "apis_used": [
+        "Open-Meteo Forecast API",
+        "Open-Meteo Archive API",
+        "ExchangeRate-API",
+        "World Bank Open Data"
+      ]
+    },
     {
       "id": "coconut-palm-sugar-sap-boil-planner-amphawa-2026-11-30",
       "title": "NamTanMuea — Wet-Day Sap-Boil Decision Sheet & Batch Ledger for Coconut Palm-Sugar Climbers and Wok-Boilers in Amphawa, Samut Songkhram",
@@ -3166,7 +3182,8 @@
     "bun-bang-fai-rocket-launch-wind-gust-go-no-go-and-fallout-zone-crowd-line-board+yasothon-phanom-phrai-roi-et-isan-thailand+village-rocket-makers-launch-captains-and-festival-safety-marshals",
     "agri-spray-drone-dawn-wind-drift-and-border-airspace-precheck-ledger+tri-ton-tinh-bien-thoai-son-an-giang-mekong-delta-vietnam+hired-rice-spray-drone-pilots-and-their-farmer-clients",
     "peat-canal-weir-board-rain-banking-and-water-table-dip-ledger+sungai-besar-sekinchan-kuala-selangor-tanjong-karang-north-selangor-malaysia+smallholder-peat-oil-palm-growers-and-canal-committee-keepers",
-    "coconut-palm-sugar-wet-day-sap-boil-decision-sheet-and-batch-ledger+amphawa-bang-khonthi-samut-songkhram-thailand+family-coconut-sugar-climbers-and-wok-boilers"
+    "coconut-palm-sugar-wet-day-sap-boil-decision-sheet-and-batch-ledger+amphawa-bang-khonthi-samut-songkhram-thailand+family-coconut-sugar-climbers-and-wok-boilers",
+    "edible-cricket-cold-night-egg-tray-and-heat-lamp-planner+khon-kaen-maha-sarakham-isan-thailand+backyard-concrete-pen-cricket-farm-households"
   ],
   "industries_covered": {
     "real_estate_urban": [
@@ -3192,7 +3209,8 @@
       "soil_health",
       "crop_insurance",
       "organic_certification",
-      "vertical_farming"
+      "vertical_farming",
+      "edible_cricket_farming"
     ],
     "disaster_emergency": [
       "wildfire_risk",
@@ -3360,19 +3378,19 @@
       "expat_relocation"
     ]
   },
-  "last_updated": "2026-11-30T08:10:00+07:00",
+  "last_updated": "2026-12-01T08:10:00+07:00",
   "rotation_state": {
-    "last_industry": "food_beverage",
-    "last_sub_industry": "coconut_palm_sugar_sap_boiling",
+    "last_industry": "agriculture_farming",
+    "last_sub_industry": "edible_cricket_farming",
     "last_geography": "thailand",
     "last_3_industries": [
-      "defense_security",
       "environment_ecology",
-      "food_beverage"
+      "food_beverage",
+      "agriculture_farming"
     ],
     "last_3_geographies": [
-      "southeast_asia",
       "malaysia",
+      "thailand",
       "thailand"
     ]
   }
