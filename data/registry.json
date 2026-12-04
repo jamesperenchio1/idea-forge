@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "description": "Master index of all generated app ideas. Prevents duplicates across runs.",
-  "total_ideas": 194,
+  "total_ideas": 195,
   "ideas": [
     {
       "id": "cricket-farm-cold-night-egg-tray-planner-khon-kaen-2026-12-01",
@@ -3005,6 +3005,22 @@
         "World Bank Indicators API",
         "Open Exchange Rates"
       ]
+    },
+    {
+      "id": "longdoi-dawn-fog-descent-brake-board-2026-12-04",
+      "title": "LongDoi Dawn — Sea-of-Mist Fog-Descent Board & Brake Cool-Down Stop Card for Hired Pickup and Van Drivers on Nan's Highway 1256 (Pua – Doi Phu Kha – Bo Kluea)",
+      "file": "2026-12-04_nan-mountain-fog-descent-brake-cooldown-board-for-hired-drivers.md",
+      "created_at": "2026-12-04T08:05:00+07:00",
+      "industry": "transportation_mobility",
+      "sub_industry": "mountain_fog_descent_brake_fade",
+      "geography": "thailand",
+      "concept_hash": "sea-of-mist-dawn-fog-descent-and-brake-cooldown-stop-card+highway-1256-pua-doi-phu-kha-bo-kluea-nan-thailand+hired-pickup-and-van-drivers-and-homestay-trip-bookers",
+      "apis_used": [
+        "Open-Meteo Forecast API",
+        "Open-Meteo Elevation API",
+        "World Bank Indicators API",
+        "Open Exchange Rates"
+      ]
     }
   ],
   "concept_hashes_used": [
@@ -3200,7 +3216,8 @@
     "peat-canal-weir-board-rain-banking-and-water-table-dip-ledger+sungai-besar-sekinchan-kuala-selangor-tanjong-karang-north-selangor-malaysia+smallholder-peat-oil-palm-growers-and-canal-committee-keepers",
     "coconut-palm-sugar-wet-day-sap-boil-decision-sheet-and-batch-ledger+amphawa-bang-khonthi-samut-songkhram-thailand+family-coconut-sugar-climbers-and-wok-boilers",
     "edible-cricket-cold-night-egg-tray-and-heat-lamp-planner+khon-kaen-maha-sarakham-isan-thailand+backyard-concrete-pen-cricket-farm-households",
-    "dialysis-flood-road-cutoff-clock-and-session-swap-card+masantol-macabebe-candaba-pampanga-central-luzon-philippines+three-times-weekly-hemodialysis-patients-caregivers-and-dialysis-unit-nurses"
+    "dialysis-flood-road-cutoff-clock-and-session-swap-card+masantol-macabebe-candaba-pampanga-central-luzon-philippines+three-times-weekly-hemodialysis-patients-caregivers-and-dialysis-unit-nurses",
+    "sea-of-mist-dawn-fog-descent-and-brake-cooldown-stop-card+highway-1256-pua-doi-phu-kha-bo-kluea-nan-thailand+hired-pickup-and-van-drivers-and-homestay-trip-bookers"
   ],
   "industries_covered": {
     "real_estate_urban": [
@@ -3316,7 +3333,8 @@
       "tuk_tuk_routing",
       "songthaew_tracking",
       "motorbike_taxi",
-      "traffic_heatmaps"
+      "traffic_heatmaps",
+      "mountain_fog_descent_brake_fade"
     ],
     "food_beverage": [
       "fermented_foods",
@@ -3396,20 +3414,20 @@
       "expat_relocation"
     ]
   },
-  "last_updated": "2026-12-03T08:20:00+07:00",
+  "last_updated": "2026-12-04T08:05:00+07:00",
   "rotation_state": {
-    "last_industry": "health_medical",
-    "last_sub_industry": "dialysis_flood_transport_window",
-    "last_geography": "southeast_asia",
+    "last_industry": "transportation_mobility",
+    "last_sub_industry": "mountain_fog_descent_brake_fade",
+    "last_geography": "thailand",
     "last_3_industries": [
-      "food_beverage",
       "agriculture_farming",
-      "health_medical"
+      "health_medical",
+      "transportation_mobility"
     ],
     "last_3_geographies": [
       "thailand",
-      "thailand",
-      "southeast_asia"
+      "southeast_asia",
+      "thailand"
     ]
   }
 }
